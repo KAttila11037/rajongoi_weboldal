@@ -3,7 +3,6 @@
     background-color: black;
     color: white;
     padding: 5px;
-    
 }
 
 .h2 {
@@ -11,6 +10,7 @@
     background-color: black;
     color: white;
     padding: 5px;
+    display: inline-block;
 }
 
 .text {
@@ -22,10 +22,11 @@
 }
 
 .text2 {
-     font-size: 20px;
+    font-size: 20px;
     text-align: center;
     max-width: 2000px;
     margin: 0 auto;
+    display: inline-block;
 }
 
 .text3 {
@@ -38,24 +39,24 @@
 }
 
 .h3 {
-     text-align: center;
+    text-align: center;
     background-color: black;
     color: white;
     padding: 5px;
 }
 
 .text4 {
-     font-size: 20px;
+    font-size: 20px;
     text-align: center;
 }
 
 img {
-     border: 2px solid black;
+    border: 2px solid black;
     border-collapse: collapse;
     margin: auto;
-     display: flex;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .container {
@@ -92,7 +93,7 @@ nav ul {
     margin: 0 auto;
     padding: 0;
     overflow: auto;
-    padding-left: 160px;
+    padding-left: 80px;
 }
 
 nav ul li {
@@ -108,3 +109,12 @@ nav ul li a {
     font-weight: bold;
     font-size: 20px;
 }
+
+#albumok {
+    padding-top: 20px;
+}
+
+#albumok img {
+    width: 400px;
+}
+
