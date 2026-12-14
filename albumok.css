@@ -1,0 +1,40 @@
+p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.container {
+    background-color: white; 
+    max-width: 960px;        
+    width: 100%;             
+    margin: 0 auto;          
+    padding: 20px;           
+    box-sizing: border-box;  
+    min-height: 100vh;       
+}
+
+body {
+    background-color: #ffffff;
+    background-image: url(images/anarchy.png), url(images/anarchy.png);
+    background-position: left top, right top;
+    background-repeat: repeat-y, repeat-y;
+    background-size: calc((100vw - 960px) / 2) auto, calc((100vw - 960px) / 2) auto;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    font-weight: bold;
+    color: black;
+    font-size: 40px;
+    float: right;
+}
+
+img {
+    width: 400px;
+    border: solid 2px black;
+}
+
+li {
+    font-size: 21px;
+}
